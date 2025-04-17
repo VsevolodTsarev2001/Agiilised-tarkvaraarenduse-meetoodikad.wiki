@@ -35,13 +35,13 @@ Using agile approaches increases the chances of project success, boosts product 
 ## 🔗 Kiirlingid / Quick Links
 
 - [🔄 Iteratiivne ja Inkrementaalne Mudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne-ja-Inkrementaalne-Mudel)
-- [🔄 Iterative & Incremental Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne-ja-Inkrementaalne-Mudel)
+- [🔄 Iterative & Incremental Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne-ja-Inkrementaalne-Mudel (ENG))
 - [🚀 12 Agile Põhimõtet](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-P%C3%B5him%C3%B5tet)
 - [🚀 12 Agile Principles](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-P%C3%B5him%C3%B5tet)
-- [🌀 Scrum Metoodika](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM)
-- [🌀 Scrum Method](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM)
+- [🌀 Scrum Metoodika](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM (EST))
+- [🌀 Scrum Method](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM (ENG))
 - [📚 Waterfall ehk Kosemudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall)
-- [📚 Waterfall Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall)
+- [📚 Waterfall Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall (ENG))
 
 
 
