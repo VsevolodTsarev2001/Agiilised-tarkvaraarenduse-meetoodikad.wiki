@@ -22,6 +22,7 @@ Iga samm täiustab eelmist versiooni kasutajate tagasiside alusel.
 
 ### 🧭 Skeem
 [Planeeri] → [Disaini] → [Arenda] → [Testi] → [Hinda]
+
                            ↑                     ↓
                            ← ← ← ← ← ← ← ← ← ← ← ← 
 
