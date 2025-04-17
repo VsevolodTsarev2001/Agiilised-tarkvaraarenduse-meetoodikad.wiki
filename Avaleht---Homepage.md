@@ -39,10 +39,8 @@ Using agile approaches increases the chances of project success, boosts product 
   [🇬🇧 12 Agile Principles](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-Principles)
 
 - 🔄 Iteratiivne ja Inkrementaalne Mudel / Iterative & Incremental Model:  
-  [🇪🇪 Iteratiivne mudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne-mudel) |  
-  [🇪🇪 Inkrementaalne mudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Inkrementaalne-mudel) |  
-  [🇬🇧 Iterative Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iterative-Model) |  
-  [🇬🇧 Incremental Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Incremental-Model)
+  [🇪🇪 Iteratiivne mudel Inkrementaalne mudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne mudel Inkrementaalne mudel) |  
+  [🇬🇧 Iterative Model Incremental Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iterative Model Incremental Model) |  
 
 - 🌀 Scrum:  
   [🇪🇪 SCRUM](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM) |  
