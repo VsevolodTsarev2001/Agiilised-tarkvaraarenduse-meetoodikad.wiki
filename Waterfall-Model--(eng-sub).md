@@ -101,10 +101,5 @@ Waterfall is not obsolete — in fact, it’s **still widely used** in industrie
 
 💬 *Waterfall is best when you know exactly what to build — and worst when you don’t.*
 
----
 
-## 🔁 Related Models
-
-- [Iterative Model →](#1-iteratiivne-mudel)
-- [Incremental Model →](#2-inkrementaalne-mudel)
 
