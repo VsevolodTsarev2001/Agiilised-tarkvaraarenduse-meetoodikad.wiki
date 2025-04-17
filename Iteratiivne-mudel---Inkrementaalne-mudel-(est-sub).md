@@ -21,9 +21,9 @@ Näide: mobiilirakendus ilmateate kuvamiseks.
 Iga samm täiustab eelmist versiooni kasutajate tagasiside alusel.
 
 ### 🧭 Skeem
-`[Planeeri] → [Disaini] → [Arenda] → [Testi] → [Hinda]`
-                     `↑                         ↓`
-                     `← ← ← ← ← ← ← ← ← ← ← ← ← ← ←`
+```[Planeeri] → [Disaini] → [Arenda] → [Testi] → [Hinda]```
+                     ```↑                         ↓```
+                     ```← ← ← ← ← ← ← ← ← ← ← ← ← ← ←```
 
 
 ### ✅ Eelised
