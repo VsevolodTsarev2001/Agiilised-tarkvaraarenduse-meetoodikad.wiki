@@ -34,14 +34,21 @@ Using agile approaches increases the chances of project success, boosts product 
 
 ## 🔗 Kiirlingid / Quick Links
 
-- [🔄 Iteratiivne ja Inkrementaalne Mudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne-ja-Inkrementaalne-Mudel)
-- [🔄 Iterative & Incremental Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iterative Model Incremental Model (ENG))
-- [🚀 12 Agile Põhimõtet](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-P%C3%B5him%C3%B5tet)
-- [🚀 12 Agile Principles](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-P%C3%B5him%C3%B5tet)
-- [🌀 Scrum Metoodika](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM (EST))
-- [🌀 Scrum Method](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM (ENG))
-- [📚 Waterfall ehk Kosemudel](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall)
-- [📚 Waterfall Model](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall (ENG))
+- 🔄 Iteratiivne ja Inkrementaalne Mudel / Iterative & Incremental Model:  
+  [🇪🇪 ET](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iteratiivne-ja-Inkrementaalne-Mudel) | 
+  [🇬🇧 EN](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Iterative-and-Incremental-Model)
+
+- 🚀 12 Agile Põhimõtted / 12 Agile Principles:  
+  [🇪🇪 ET](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-P%C3%B5him%C3%B5tted) | 
+  [🇬🇧 EN](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/12-Agile-Principles)
+
+- 🌀 Scrum Metoodika / Scrum Method:  
+  [🇪🇪 ET](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM) | 
+  [🇬🇧 EN](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/SCRUM-EN)
+
+- 📚 Waterfall ehk Kosemudel / Waterfall Model:  
+  [🇪🇪 ET](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall) | 
+  [🇬🇧 EN](https://github.com/VsevolodTsarev2001/Agiilised-tarkvaraarenduse-meetoodikad/wiki/Waterfall-EN)
 
 
 
