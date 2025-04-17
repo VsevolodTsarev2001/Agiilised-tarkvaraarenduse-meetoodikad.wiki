@@ -1,15 +1,83 @@
-<html><body>
-<!--StartFragment--><h3 data-pm-slice="1 1 []"><span><strong>12 Agile Põhiprintsiipi</strong></span></h3><ol data-spread="true" start="1"><li><p><span><strong>Klientide rahulolu varajase ja pideva tarnimise kaudu</strong></span><br><span>Tarnime tarkvara varakult ja tihti, et maksimeerida kliendi rahulolu ja väärtust.</span><br><span><em>Näide:</em></span><span> E-kaubanduse platvormi arendusmeeskond lisab iga kahe nädala järel uusi funktsioone, näiteks tellimuste jälgimine või makseviiside valik. Klient saab kohe uut lahendust kasutada ja anda tagasisidet, mis suunab järgmisi arendusetappe.</span></p></li><li><p><span><strong>Muudatuste tervitamine ka hilises arendusetapis</strong></span><br><span>Isegi hilises faasis tehtud muudatused on teretulnud, kui need suurendavad kliendi väärtust.</span><br><span><em>Näide:</em></span><span> Kui klient avastab uue ärivajaduse projektis juba pärast disainietappi, siis meeskond reageerib kiiresti ja kohandab süsteemi, lisades vajaliku mooduli ilma kogu projekti ümber tegemata.</span></p></li><li><p><span><strong>Väärtuse sagedane tarnimine</strong></span><br><span>Tarnitakse töötav tarkvara regulaarselt – iga paari nädala tagant.</span><br><span><em>Näide:</em></span><span> Mobiilirakenduse puhul antakse iga kahe nädala tagant välja uus versioon, kus on lisatud väikesed täiustused, näiteks uus otsingufunktsioon või kasutajaliidese parandus.</span></p></li><li><p><span><strong>Koostöö arendajate ja äripoolte vahel</strong></span><br><span>Tihe ja igapäevane koostöö äripoole ja arendustiimi vahel.</span><br><span><em>Näide:</em></span><span> Arendusmeeskond korraldab iga nädal koosoleku äripartneritega, kus arutatakse prioriteete ja muudetakse backlog’i vastavalt turu või kasutajate muutuvatele vajadustele.</span></p></li><li><p><span><strong>Ehita projekte motiveeritud inimeste ümber</strong></span><br><span>Loo keskkond, kus inimesed tunnevad vastutust ja saavad ise otsustada.</span><br><span><em>Näide:</em></span><span> Meeskond saab ise valida töövahendid ja otsustada sprintide ülesannete üle, mis tõstab motivatsiooni ja vastutustunnet tulemuse eest.</span></p></li><li><p><span><strong>Tõhus suhtlus näost näkku</strong></span><br><span>Kõige tõhusam viis infot edastada on näost näkku (või vahetu kanal).</span><br><span><em>Näide:</em></span><span> Kuigi meeskond töötab osaliselt distantsilt, kasutatakse igapäevaseid videokõnesid, et vältida valestimõistmisi ning lahendada küsimused kiiresti ja otse.</span></p></li><li><p><span><strong>Töötav tarkvara on edu mõõdupuu</strong></span><br><span>Mitte dokumentatsioon või ajakava, vaid reaalne, toimiv tarkvara näitab edu.</span><br><span><em>Näide:</em></span><span> Uus klient saab süsteemi demo juba kuu aja pärast ja saab iseseisvalt testida ning anda tagasisidet, selle asemel et oodata projekti lõppu.</span></p></li><li><p><span><strong>Jätkusuutlik töötempo</strong></span><br><span>Meeskond peab suutma jätkata püsiva rütmiga pikaajaliselt.</span><br><span><em>Näide:</em></span><span> Planeerides sprinti arvestatakse arendajate töökoormusega, vältides olukordi, kus töötatakse üle või jäädakse hiljaks — see tagab rahuloleva ja pühendunud tiimi.</span></p></li><li><p><span><strong>Tehniline kvaliteet ja hea disain</strong></span><br><span>Pidev fookus tehnilisele tipptasemele ja koodi puhtusele.</span><br><span><em>Näide:</em></span><span> Iga funktsionaalsuse lisamisel kirjutatakse automaattestid, tehakse koodikontroll ja järgitakse ühtset arhitektuuripõhimõtet, et vältida tehnilise võla kuhjumist.</span></p></li><li><p><span><strong>Lihtsus – maksimeeri tehtava töö hulka</strong></span><br><span>Keskendutakse sellele, mis on oluline, vältides üleliigset keerukust.</span><br><span><em>Näide:</em></span><span> Uue süsteemi MVP sisaldab ainult põhifunktsioone: kasutajate registreerimine ja põhiteenus, ülejäänud lisatakse hiljem vastavalt vajadusele.</span></p></li><li><p><span><strong>Iseorganiseeruvad meeskonnad</strong></span><br><span>Parimad tulemused tulevad autonoomsetelt ja vastutustundlikelt meeskondadelt.</span><br><span><em>Näide:</em></span><span> Tiim otsustab ise sprintide planeerimise, ülesannete jaotuse ja lähenemisviisi – tulemuseks on efektiivne ja enesekindel arendustiim.</span></p></li><li><p><span><strong>Pidev reflekteerimine ja kohandamine</strong></span><br><span>Tiimid analüüsivad regulaarselt oma tööd ja protsesse ning parandavad neid.</span><br><span><em>Näide:</em></span><span> Pärast igat sprinti viiakse läbi retrospektiiv, kus lepitakse kokku konkreetsed parendused, näiteks paremad koosoleku ajad või tööjaotuse muutmine järgmises tsüklis.</span></p></li></ol><div><hr></div><h3><span><strong>Agile vs Traditsioonilised Metoodikad</strong></span></h3>
-Omadus | Agile-metoodikad | Traditsioonilised metoodikad
--- | -- | --
-Lähenemine | Iteratiivne ja inkrementaalne | Lineaarne ja järjestikune
-Kohanemisvõime | Väga paindlik | Väga piiratud
-Kliendi kaasamine | Kogu protsessi vältel | Peamiselt alguses ja lõpus
-Tööjaotus | Iseseisvad, ristfunktsionaalsed tiimid | Hierarhiline, fikseeritud rollid
-Dokumentatsioon | Minimaalne, piisav arenduseks | Ulatuslik ja formaalne
-Tarneviis | Väikeste osade kaupa | Ühekordne, suur väljalase
-Riskijuhtimine | Jooksev – probleemid avastatakse varakult | Hiline – probleemid võivad ilmneda lõpus
+# **12 Agile Põhimõtted**
 
-<div><hr></div><h3><span><strong>Agile mõtteviis kokkuvõttes</strong></span></h3><p><span>Agile ei ole ainult arendusprotsess, vaid </span><span><strong>mõtteviis</strong></span><span>, mis keskendub koostööle, paindlikkusele, kliendiväärtusele ja pidevale täiustamisele. Selle edukas rakendamine eeldab usaldust, avatust ja valmisolekut õppida nii meeskonnalt kui klientidelt.</span></p><p><span>💬 </span><span><em>"Tööta tihedalt koos, tarnige sageli ja kohanduge kiiresti."</em></span></p><p></p><!--EndFragment-->
-</body>
-</html>
+## **Agile Manifest ja Taust**
+
+**Agile Manifesto** loodi 2001. aastal 17 arendaja koostöös, et pakkuda paindlikumat, inimkesksemat ja koostööd väärtustavat lähenemist tarkvaraarendusele. Selle keskmes on **neli väärtust** ja **12 põhiprintsiipi**, mis juhivad meeskondi kiirema, paindlikuma ja kliendikeskse arendusprotsessi suunas.
+
+---
+
+## **12 Agile Põhiprintsiipi**
+
+1. **Klientide rahulolu varajase ja pideva tarnimise kaudu**  
+   Tarnime tarkvara varakult ja tihti, et maksimeerida kliendi rahulolu ja väärtust.  
+   _Näide:_ E-kaubanduse platvormi arendusmeeskond lisab iga kahe nädala järel uusi funktsioone, nagu tellimuste jälgimine või makseviiside valik.
+
+2. **Muudatuste tervitamine ka hilises arendusetapis**  
+   Agile toetab hiliseid muudatusi, kui need suurendavad väärtust.  
+   _Näide:_ Klient palub lisada uue mooduli pärast disaini kinnitamist ning tiim kohandab plaani kiiresti.
+
+3. **Väärtuse sagedane tarnimine**  
+   Tarnitakse töötav tarkvara regulaarselt, näiteks iga 2 nädala tagant.  
+   _Näide:_ Rakenduse iga uus versioon sisaldab väikest, kuid kasutajale nähtavat täiustust.
+
+4. **Koostöö arendajate ja äripoolte vahel**  
+   Igapäevane koostöö tagab, et tiim liigub õiges suunas.  
+   _Näide:_ Arendus ja müük kohtuvad kord nädalas, et sünkroniseerida eesmärgid.
+
+5. **Ehita projekte motiveeritud inimeste ümber**  
+   Edu põhineb motiveeritud ja iseseisvalt töötavatel inimestel.  
+   _Näide:_ Meeskond ise otsustab tööjaotuse ja kasutatavad tehnoloogiad.
+
+6. **Tõhus suhtlus näost näkku**  
+   Kiireim ja tõhusaim info liikumine toimub vahetult.  
+   _Näide:_ Igapäevased stand-up'id või videokõned aitavad vältida arusaamatusi.
+
+7. **Töötav tarkvara on edu mõõdupuu**  
+   Peamine mõõdik on see, kas tarkvara töötab, mitte kui palju on tehtud.  
+   _Näide:_ Beeta-versiooni testivad kasutajad juba kuu pärast arenduse algust.
+
+8. **Jätkusuutlik töötempo**  
+   Arendusmeeskond säilitab stabiilse rütmi pikema aja vältel.  
+   _Näide:_ Sprinti maht määratakse nii, et see oleks realistlik ja mitte ülekoormav.
+
+9. **Tehniline kvaliteet ja hea disain**  
+   Kvaliteet tagab koodi hooldatavuse ja paindlikkuse.  
+   _Näide:_ Koodile tehakse pidevalt refaktoreerimist ja automaatseid teste.
+
+10. **Lihtsus – maksimeeri tehtava töö hulka**  
+    Hoitakse asjad lihtsana, keskendudes vaid sellele, mis on vajalik.  
+    _Näide:_ MVP sisaldab ainult kõige kriitilisemaid funktsioone.
+
+11. **Iseorganiseeruvad meeskonnad**  
+    Parimad tulemused sünnivad iseseisvates meeskondades.  
+    _Näide:_ Tiim planeerib ise sprindi eesmärgid ja tööjaotuse.
+
+12. **Pidev reflekteerimine ja kohandamine**  
+    Meeskond analüüsib regulaarselt, kuidas paremaks saada.  
+    _Näide:_ Iga sprint lõpeb retrospektiiviga, kus tehakse parendusi järgmise tsükli jaoks.
+
+---
+
+## **Agile vs Traditsioonilised Metoodikad**
+
+| **Omadus**              | **Agile-metoodikad**                    | **Traditsioonilised metoodikad**          |
+|------------------------|------------------------------------------|--------------------------------------------|
+| Lähenemine             | Iteratiivne, inkrementaalne              | Lineaarne                                  |
+| Kohanemisvõime         | Väga paindlik                            | Väga piiratud                              |
+| Kliendi kaasamine      | Kogu protsessi vältel                    | Alguses ja lõpus                           |
+| Töökorraldus           | Iseorganiseeruvad, ristfunktsionaalsed   | Hierarhiline, juhitud                      |
+| Dokumentatsioon        | Vajalik miinimum                         | Ulatuslik ja formaalne                     |
+| Tarnimine              | Tihti, väikeste osadena                  | Üks kord, projekti lõpus                   |
+| Riskijuhtimine         | Jooksev ja pidev                         | Lõpufaasis, hilinenud riskide avastamine  |
+
+---
+
+## **Agile mõtteviis Kokkuvõttes**
+
+Agile ei ole ainult metoodika, vaid **mõtteviis**, mis rõhutab:
+- tihedat koostööd,
+- kiiret reageerimist muutustele,
+- pidevat täiustamist,
+- ja keskendumist kliendi jaoks loodavale väärtusele.
+
+> *“Tööta tihedalt koos, tarnige sageli ja kohanduge kiiresti.”*
